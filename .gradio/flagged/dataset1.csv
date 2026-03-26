@@ -1,0 +1,5 @@
+"Protein ID (e.g., P04637)","Mutation (e.g., R273H)",Prediction Output,timestamp
+P04637,R273H,"### Error
+[Errno 2] No such file or directory: 'D:\\Protein_project\\dataset\\uniprot\\uniprot_sprot.fasta'",2026-03-12 16:16:44.609397
+P04637,R273H,"### Error
+[Errno 2] No such file or directory: 'D:\\Protein_project\\dataset\\uniprot\\uniprot_sprot.fasta'",2026-03-12 16:58:22.764469
